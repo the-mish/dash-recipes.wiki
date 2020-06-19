@@ -1,10 +1,6 @@
 ### *I've found a variety of options for breakfast! Enjoy~*
 
-[Baked French Toast Fritters with Apples and Bananas](https://github.com/mishka-goodgirl/dash-recipes/wiki/Baked_French_Toast_Fritters_with_Apples_and_Bananas)
-
-[Flax Banana Yogurt Muffins](https://github.com/mishka-goodgirl/dash-recipes/wiki/Flax_Banana_Yogurt_Muffins)
-
-Banana-Nut Bread
+[Banana-Nut Bread](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=9&rId=282)
 
 Oatmeal Pecan Waffles
 
