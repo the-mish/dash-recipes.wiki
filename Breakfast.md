@@ -12,3 +12,6 @@
 [Turkey Sausage and Mushroom Strata](https://thedashdiet.net/turkey-sausage-and-mushroom-strata/)
 
 [Fruit Pizza](https://thedashdiet.net/fruit-pizza/)
+
+[Flax Banana Yogurt Muffins](https://thedashdiet.net/flax-banana-yogurt-muffins/)
+
