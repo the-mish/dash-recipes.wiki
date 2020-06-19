@@ -2,9 +2,9 @@
 
 [breakfast](https://github.com/mishka-goodgirl/dash-recipes/wiki/Breakfast)
 
-[vegetarian](https://github.com/mishka-goodgirl/dash-recipes/wiki/Vegetarian)
+[lunch](https://github.com/mishka-goodgirl/dash-recipes/wiki/Lunch)
 
-[non-vegetarian](https://github.com/mishka-goodgirl/dash-recipes/wiki/Non-vegetarian)
+[dinner](https://github.com/mishka-goodgirl/dash-recipes/wiki/Dinner)
 
 [snack and dessert](https://github.com/mishka-goodgirl/dash-recipes/wiki/Snack-and-Dessert)
 
