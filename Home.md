@@ -12,4 +12,3 @@
 [A quick overview of DASH]()
 
 [Supporting Resources]()
-TODO https://healthyeating.nhlbi.nih.gov/default.aspx
