@@ -1,11 +1,11 @@
 ### *Looking to cook a delicious meal?*
 
-[breakfast recipes](https://github.com/mishka-goodgirl/dash-recipes/wiki/Breakfast)
+[breakfast](https://github.com/mishka-goodgirl/dash-recipes/wiki/Breakfast)
 
-[vegetarian recipes](https://github.com/mishka-goodgirl/dash-recipes/wiki/vegetarian_recipes)
+[vegetarian](https://github.com/mishka-goodgirl/dash-recipes/wiki/vegetarian)
 
-[non-vegetarian recipes](https://github.com/mishka-goodgirl/dash-recipes/wiki/nonvegetarian_recipes)
+[non-vegetarian](https://github.com/mishka-goodgirl/dash-recipes/wiki/non-vegetarian)
 
-[snack and dessert recipes](https://github.com/mishka-goodgirl/dash-recipes/wiki/snack_and_dessert_recipes)
+[snack and dessert](https://github.com/mishka-goodgirl/dash-recipes/wiki/snack_and_dessert)
 
 ![](http://media.giphy.com/media/kYyvbr25obfC8/giphy.gif)
