@@ -9,8 +9,7 @@
 
 [Corn Bread](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=8&rId=59)
 
-               (I noticed this recipe calls for margerine, which is an altered fat... I would personally stick with butter. 
-                Additionally, I recommend using whole wheat flour over all-purpose flour because of its added benefits)
+               (I noticed this recipe calls for margerine, which is an altered fat... I would personally stick with butter.)
 
 [Homestyle Biscuits](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=8&rId=226)
 
