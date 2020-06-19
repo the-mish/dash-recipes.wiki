@@ -8,4 +8,6 @@
 
 [snack and dessert](https://github.com/mishka-goodgirl/dash-recipes/wiki/Snack-and-Dessert)
 
+[sauces and dressings](https://github.com/mishka-goodgirl/dash-recipes/wiki/Sauces-and-Dressings)
+
 ![](http://media.giphy.com/media/kYyvbr25obfC8/giphy.gif)
