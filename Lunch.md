@@ -11,6 +11,8 @@
 
 [Chicken Mushroom Fricasse](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=16)
 
+[Pasta Caprese](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=5&rId=46)
+
 [Chicken Salad](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=287)
 
 [Mexican Lasagna](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=129)
