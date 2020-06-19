@@ -15,3 +15,10 @@
 
 [Yosemite Chicken Stew n' Dumplings](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=15&rId=255)
 
+[Beef Stroganoff](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=1&rId=183)
+
+[Chilean Corn and Meat Pie](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=1&rId=207)
+
+
+
+
