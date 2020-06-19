@@ -10,4 +10,6 @@
 
 [sauces and dressings](https://github.com/mishka-goodgirl/dash-recipes/wiki/Sauces-and-Dressings)
 
+[side options](https://github.com/mishka-goodgirl/dash-recipes/wiki/Side-Options)
+
 ![](http://media.giphy.com/media/kYyvbr25obfC8/giphy.gif)
