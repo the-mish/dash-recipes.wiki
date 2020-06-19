@@ -11,4 +11,4 @@
 
 [Turkey Sausage and Mushroom Strata](https://thedashdiet.net/turkey-sausage-and-mushroom-strata/)
 
-[Turkey Sausage and Mushroom Strata](https://thedashdiet.net/turkey-sausage-and-mushroom-strata/)
+[Fruit Pizza](https://thedashdiet.net/fruit-pizza/)
