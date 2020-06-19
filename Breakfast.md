@@ -3,9 +3,9 @@
 
 [Banana-Nut Bread](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=9&rId=282)
 
-Oatmeal Pecan Waffles
+[Oatmeal Pecan Waffles](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=9&rId=152)
 
-Veggie Quiche Minis
+[Veggie Quiche Minis]()
 
 Spinach, Mushroom, & Parm Scramble
 
