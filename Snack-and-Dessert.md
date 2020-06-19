@@ -10,3 +10,6 @@
 ![](https://healthyeating.nhlbi.nih.gov/images/food/Lumpiang_Sariwa.jpg)
 
 [Make-Your-Own Snack Mix](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=10&rId=164)
+
+[Oven-fried Yucca](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=10&rId=166)
+
