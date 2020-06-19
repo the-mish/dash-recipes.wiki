@@ -23,6 +23,10 @@
 
 [Banana Nut Pancakes](https://thedashdiet.net/banana-nut-pancakes/)
 
+[WW Pumpkin Pancakes](https://thedashdiet.net/whole-wheat-pumpkin-pancakes/)
+
+![](https://thedashdiet.net/wp-content/uploads/2016/05/whole-wheat-pumpkin-pancakes-500x300.jpg)
+
 
 
 
