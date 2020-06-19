@@ -13,4 +13,6 @@
 
 [Oven-fried Yucca](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=10&rId=166)
 
+[Bruschetta](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=10&rId=157)
+
 [Vietnamese Fresh Spring Rolls or Gỏi Cuốn](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=10&rId=247)
