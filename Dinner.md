@@ -21,6 +21,14 @@
 
 [Scrumptious Meatloaf](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=1&rId=248)
 
+[Shepherd's Pie](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=124)
 
+[Thai Chicken Curry](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=10)
+
+[Sweet n Sour Chicken](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=12)
+
+[Oven Fried Fish](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=3&rId=234)
+
+[Teriyaki Salmon and Veggies](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=3&rId=23)
 
 
