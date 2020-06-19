@@ -1,8 +1,8 @@
-I have found a variety of breakfast options using the DASH diet! Enjoy~
+### *I've found a variety of options for breakfast! Enjoy~*
 
-Baked French Toast Fritters with Apples and Bananas
+[Baked French Toast Fritters with Apples and Bananas](https://github.com/mishka-goodgirl/dash-recipes/wiki/Baked_French_Toast_Fritters_with_Apples_and_Bananas)
 
-Lemon-Zucchini Muffins
+[Flax Banana Yogurt Muffins](https://github.com/mishka-goodgirl/dash-recipes/wiki/Flax_Banana_Yogurt_Muffins)
 
 Banana-Nut Bread
 
@@ -13,8 +13,6 @@ Veggie Quiche Minis
 Spinach, Mushroom, & Parm Scramble
 
 Fruit Pizza
-
-Flax Banana Yogurt Muffins
 
 Egg and Tomato Breakfast Melts
 
