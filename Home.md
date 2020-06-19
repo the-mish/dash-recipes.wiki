@@ -7,4 +7,3 @@
 ## A quick overview of DASH
 ## Supporting Resources
 
-![](https://www.ipscommons.sg/wp-content/uploads/2015/09/ThinkstockPhotos-170081482.jpg)
