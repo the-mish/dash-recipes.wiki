@@ -9,16 +9,6 @@
 
 [Spinach, Mushroom, & Parm Scramble](https://thedashdiet.net/spinach-mushroom-and-feta-cheese-scramble/) 
 
-Fruit Pizza
+[Turkey Sausage and Mushroom Strata](https://thedashdiet.net/turkey-sausage-and-mushroom-strata/)
 
-Egg and Tomato Breakfast Melts
-
-Whole-Wheat Pumpkin Pancakes
-
-Make-Ahead Breakfast Casserole
-
-Egg & Sausage Ciabatta Breakfast Pizzas
-
-Vegetarian Breakfast Burrito
-
-
+[Turkey Sausage and Mushroom Strata](https://thedashdiet.net/turkey-sausage-and-mushroom-strata/)
