@@ -5,9 +5,9 @@
 
 [Oatmeal Pecan Waffles](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=9&rId=152)
 
-[Veggie Quiche Minis]()
+[Veggie Quiche Minis](https://thedashdiet.net/veggie-quiche-muffins/)
 
-Spinach, Mushroom, & Parm Scramble
+[Spinach, Mushroom, & Parm Scramble](https://thedashdiet.net/spinach-mushroom-and-feta-cheese-scramble/) 
 
 Fruit Pizza
 
