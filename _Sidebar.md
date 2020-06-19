@@ -6,6 +6,6 @@
 
 [non-vegetarian](https://github.com/mishka-goodgirl/dash-recipes/wiki/Non-vegetarian)
 
-[snack and dessert](https://github.com/mishka-goodgirl/dash-recipes/wiki/Snack_and_dessert)
+[snack and dessert](https://github.com/mishka-goodgirl/dash-recipes/wiki/Snack-and-Dessert)
 
 ![](http://media.giphy.com/media/kYyvbr25obfC8/giphy.gif)
