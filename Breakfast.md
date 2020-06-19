@@ -13,11 +13,16 @@
 
 [Fruit Pizza](https://thedashdiet.net/fruit-pizza/)
 
+![](https://thedashdiet.net/wp-content/uploads/2017/11/Fruit-Pizza.jpg)
+
 [Flax Banana Yogurt Muffins](https://thedashdiet.net/flax-banana-yogurt-muffins/)
 
 [Egg and Tomato Bk Melt](https://thedashdiet.net/eggs-and-tomato-breakfast-melts/)
 
 [Avocado "Toast"](https://thedashdiet.net/crunchy-avocado-toast/)
+
+[Banana Nut Pancakes](https://thedashdiet.net/banana-nut-pancakes/)
+
 
 
 
