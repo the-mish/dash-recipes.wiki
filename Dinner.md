@@ -31,6 +31,8 @@
 
 [Cajun Chicken Pasta](https://skinnyms.com/skinny-cajun-chicken-pasta/)
 
+![](https://skinnyms.com/wp-content/uploads/2019/05/Skinny-Cajun-Chicken-Pasta-1.jpg)
+
 [Shepherd's Pie](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=124)
 
 [Thai Chicken Curry](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=10)
