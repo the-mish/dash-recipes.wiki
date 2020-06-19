@@ -25,6 +25,12 @@
 
 [Scrumptious Meatloaf](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=1&rId=248)
 
+[Orange Chicken](https://skinnyms.com/6-ingredient-orange-chicken-recipe/)
+
+[Slow Cook Taco Soup](https://skinnyms.com/slow-cooker-taco-soup/)
+
+[Cajun Chicken Pasta](https://skinnyms.com/skinny-cajun-chicken-pasta/)
+
 [Shepherd's Pie](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=124)
 
 [Thai Chicken Curry](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=10)
