@@ -1,7 +1,17 @@
 ### These recipes are so good, they're sure to LUNCH you right into SPACE!!
 *the following recipes were found on third party websites and are not my own*
 
+[Hawaiian Huli Huli Chicken](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=126)
+
 [Pupusas Revueltas or Salvadoran-Style Stuffed Masa Cakes](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=10&rId=176)
 
 ![](https://healthyeating.nhlbi.nih.gov/images/food/Pupusas_Revueltas.jpg)
+
+[Baked Eggrolls](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=125)
+
+[Chicken Mushroom Fricasse](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=16)
+
+[Chicken Salad](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=287)
+
+[Mexican Lasagna](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=129)
 
