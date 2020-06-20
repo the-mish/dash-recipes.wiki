@@ -7,7 +7,7 @@
 
 [Why DASH?](https://github.com/mishka-goodgirl/dash-recipes/wiki/Why-DASH%3F)
 
-[What is Hypertension?](https://github.com/mishka-goodgirl/dash-recipes/wiki/What-Is-Hypertension)
+[What is Hypertension?](https://github.com/mishka-goodgirl/dash-recipes/wiki/What-Is-Hypertension%3F)
 
 [Causes and Risks of HTN](https://github.com/mishka-goodgirl/dash-recipes/wiki/Causes-And-Risks-of-HTN)
 
