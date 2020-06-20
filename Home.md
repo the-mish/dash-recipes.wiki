@@ -11,4 +11,6 @@
 
 [Causes and Risks of HTN](https://github.com/mishka-goodgirl/dash-recipes/wiki/Causes-And-Risks-of-HTN)
 
+[The DASH Eating Plan](https://github.com/mishka-goodgirl/dash-recipes/wiki/DASH-eating-plan)
+
 [Supporting Resources](https://github.com/mishka-goodgirl/dash-recipes/wiki/Supporting-Resources)
