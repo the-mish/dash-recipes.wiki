@@ -1,18 +1,18 @@
-A combination of the following: 
+# A combination of the following: 
 
-health conditions (i.e. Obesity)
+* health conditions (i.e. obesity)
 
-physical inactivity
+* physical inactivity
 
-diet
+* diet
 
-alcohol use
+* alcohol use
 
-tobacco use
+* tobacco use
 
-genetics/family history  
+* genetics/family history  
 
-age
+* age
 
 
 
