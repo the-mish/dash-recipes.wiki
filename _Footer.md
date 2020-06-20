@@ -1,1 +1,1 @@
-dedicated to those who seek to live longer, healthier lives and minimize the complications of impactful disease
+This resource is dedicated to those who seek to live longer, healthier lives and minimize the complications of disabling illnesses in the future.
