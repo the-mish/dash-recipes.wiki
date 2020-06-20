@@ -7,7 +7,7 @@
 
 ![](https://healthyeating.nhlbi.nih.gov/images/food/asian_pork.jpg)
 
-[Black Bean and Quinoa Chili Bowl](https://skinnyms.com/black-bean-and-quinoa-chili-bowl-recipe/))
+[Black Bean and Quinoa Chili Bowl](https://skinnyms.com/black-bean-and-quinoa-chili-bowl-recipe/)
 
 [Fish Tacos](https://skinnyms.com/these-summer-fish-tacos-are-absolutely-scrumptious/)
 
