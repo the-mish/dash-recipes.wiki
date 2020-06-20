@@ -24,3 +24,7 @@
 [No Bake Chocolate-Covered Cookie Dough Bars](https://skinnyms.com/vegan-cookie-dough-recipe/)
 
 [No Bake Oatmeal Chocolate Cookies](https://skinnyms.com/no-bake-oatmeal-chocolate-cookies/)
+
+[Chocolate Covered Cheesecake Bites](https://skinnyms.com/chocolate-covered-cheesecake-bites/)
+
+![](https://skinnyms.com/wp-content/uploads/2016/11/Chocolate-covered-cheesecake-bites-Recipe.jpg)
