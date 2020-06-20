@@ -9,4 +9,6 @@
 
 [What is Hypertension?](https://github.com/mishka-goodgirl/dash-recipes/wiki/What-Is-Hypertension)
 
+[What are the Causes and Risks of HTN?](https://github.com/mishka-goodgirl/dash-recipes/wiki/What-Is-Hypertension
+
 [Supporting Resources](https://github.com/mishka-goodgirl/dash-recipes/wiki/Supporting-Resources)
