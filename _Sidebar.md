@@ -12,6 +12,12 @@
 
 [side options](https://github.com/mishka-goodgirl/dash-recipes/wiki/Side-Options)
 
-[supporting resources](https://github.com/mishka-goodgirl/dash-recipes/wiki/Supporting-Resources)
+[xxx](xxx)
+
+[xxx](xxx)
+
+[xxx](xxx)
+
+[xxx](xxx)
 
 ![](http://media.giphy.com/media/kYyvbr25obfC8/giphy.gif)
