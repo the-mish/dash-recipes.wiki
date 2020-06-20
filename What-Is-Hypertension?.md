@@ -10,5 +10,5 @@ The second number, called _diastolic blood pressure_, measures the pressure in y
 
 If the measurement reads 120 systolic and 80 diastolic, you would say, “120 over 80,” or write, “120/80 mmHg.” **A normal blood pressure level is less than 120/80 mmHg (CDC).** 
 
-Hypertension increases the risk for other health problems, such as heart disease, heart attacks (myocardial infarction), and strokes (cardiovascular attack) according to the Centers for Disease Control and Prevention [CDC], ed. 2020).
+Hypertension increases the risk for other health problems, such as heart disease, heart attacks (myocardial infarction), and strokes (cardiovascular attack) according to the CDC.
 
