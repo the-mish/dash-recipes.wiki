@@ -1,4 +1,4 @@
-### *Looking to cook a delicious meal?*
+### *Looking to cook a delicious meal? Look no further!*
 
 [breakfast](https://github.com/mishka-goodgirl/dash-recipes/wiki/Breakfast)
 
