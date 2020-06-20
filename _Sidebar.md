@@ -14,10 +14,4 @@
 
 [Why DASH?](https://github.com/mishka-goodgirl/dash-recipes/wiki/Why-Dash)
 
-[xxx](xxx)
-
-[xxx](xxx)
-
-[xxx](xxx)
-
 ![](http://media.giphy.com/media/kYyvbr25obfC8/giphy.gif)
