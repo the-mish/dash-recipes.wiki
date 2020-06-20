@@ -12,7 +12,7 @@
 
 [side options](https://github.com/mishka-goodgirl/dash-recipes/wiki/Side-Options)
 
-[xxx](xxx)
+[Why DASH?](https://github.com/mishka-goodgirl/dash-recipes/wiki/Why-Dash)
 
 [xxx](xxx)
 
