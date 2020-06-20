@@ -5,10 +5,10 @@
 
 *this is the Black Bean and Quinoa Chili Bowl, which can be found under the dinner options!*
 
-[Why DASH?]()
+[Why DASH?](https://github.com/mishka-goodgirl/dash-recipes/wiki/Why-Dash)
 
-[What is Hypertension?]()
+[What is DASH?](https://github.com/mishka-goodgirl/dash-recipes/wiki/What-Is-Dash)
 
-[A quick overview of DASH]()
+[What is Hypertension?](https://github.com/mishka-goodgirl/dash-recipes/wiki/What-Is-Hypertension)
 
 [Supporting Resources](https://github.com/mishka-goodgirl/dash-recipes/wiki/Supporting-Resources)
