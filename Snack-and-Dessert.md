@@ -16,3 +16,11 @@
 [Bruschetta](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=10&rId=157)
 
 [Vietnamese Fresh Spring Rolls or Gỏi Cuốn](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=10&rId=247)
+
+[Peanut Butter Cookies](https://skinnyms.com/4-ingredient-peanut-butter-cookies-recipe/)
+
+[Gingerbread Scones](https://skinnyms.com/gingerbread-scones/)
+
+[No Bake Chocolate-Covered Cookie Dough Bars](https://skinnyms.com/vegan-cookie-dough-recipe/)
+
+[No Bake Oatmeal Chocolate Cookies](https://skinnyms.com/no-bake-oatmeal-chocolate-cookies/)
