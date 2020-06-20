@@ -1,1 +1,1 @@
-dedicated to those who seek to live longer, healthier lives
+dedicated to those who seek to live longer, healthier lives and minimize the complications of impactful disease
