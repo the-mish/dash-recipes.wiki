@@ -1,8 +1,18 @@
 A combination of the following: 
 
-health conditions
-physical inactivity, diet, tobacco use, alcohol, and obesity
-genetics/family history is highlighted. 
+health conditions (i.e. Obesity)
+
+physical inactivity
+
+diet
+
+alcohol use
+
+tobacco use
+
+genetics/family history  
+
 age
-Statistically, the older you are the more likely you are to develop HTN as an American, regardless of sex. 
+
+
 
