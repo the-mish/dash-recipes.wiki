@@ -12,6 +12,4 @@
 
 [side options](https://github.com/mishka-goodgirl/dash-recipes/wiki/Side-Options)
 
-[Why DASH?](https://github.com/mishka-goodgirl/dash-recipes/wiki/Why-Dash)
-
 ![](http://media.giphy.com/media/kYyvbr25obfC8/giphy.gif)
