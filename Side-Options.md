@@ -5,6 +5,10 @@
 
 [Tasty Tasty Greens](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=7&rId=231)
 
+[Cornbread Stuffing](https://skinnyms.com/slow-cooker-cornbread-stuffing/)
+
+![](https://skinnyms.com/wp-content/uploads/2018/11/Slow-Cooker-Cornbread-Stuffing.jpg)
+
 [Garden Potato Salad](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=7&rId=276)
 
 [Corn Bread](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=8&rId=59)
