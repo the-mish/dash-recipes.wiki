@@ -13,6 +13,10 @@
 
 [Pasta Caprese](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=5&rId=46)
 
+[Black Bean Soup](https://skinnyms.com/easy-black-bean-soup-with-avocado/)
+
+![](https://skinnyms.com/wp-content/uploads/2018/12/Easy-Black-Bean-Soup-with-Avocado-1.png)
+
 [Chicken Salad](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=287)
 
 [Mexican Lasagna](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=129)
