@@ -8,3 +8,7 @@
 [Tuscan White Bean Dip](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=13&rId=136)
 
 [Vinaigrette Salad Dressing](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=13&rId=199)
+
+[Ginger Soy Dressing](https://skinnyms.com/sesame-kale-salad-with-ginger-soy-dressing/)
+
+![](https://skinnyms.com/wp-content/uploads/2018/01/Sesame-Kale-Salad-with-Ginger-Soy-Dressing-Recipe-750x498.jpg)
