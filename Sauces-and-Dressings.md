@@ -7,6 +7,8 @@
 
 [Tuscan White Bean Dip](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=13&rId=136)
 
+[Orange Ginger Dressing](https://skinnyms.com/orange-ginger-sesame-salad-dressing/)
+
 [Vinaigrette Salad Dressing](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=13&rId=199)
 
 [Ginger Soy Dressing](https://skinnyms.com/sesame-kale-salad-with-ginger-soy-dressing/)
