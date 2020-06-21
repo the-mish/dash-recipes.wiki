@@ -5,8 +5,6 @@
 
 [Pupusas Revueltas or Salvadoran-Style Stuffed Masa Cakes](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=10&rId=176)
 
-![](https://healthyeating.nhlbi.nih.gov/images/food/Pupusas_Revueltas.jpg)
-
 [Baked Eggrolls](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=125)
 
 [Chicken Mushroom Fricasse](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=16)
@@ -20,4 +18,10 @@
 [Chicken Salad](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=287)
 
 [Mexican Lasagna](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=129)
+
+[Fried Chicken Sliders](https://skinnyms.com/cheesecake-factorys-southern-fried-chicken-sliders-copycat-recipe/)
+
+[Baked Chicken and Veggie Spring Rolls](https://skinnyms.com/baked-chicken-and-vegetable-spring-rolls/)
+
+![](https://skinnyms.com/wp-content/uploads/2018/07/BakedChickenAndVegetableSpringRolls-5.jpg)
 
