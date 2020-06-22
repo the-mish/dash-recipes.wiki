@@ -35,6 +35,12 @@
 
 [Peanut Chicken Cabbage Wraps](http://www.eatingwell.com/recipe/251434/peanut-chicken-cabbage-wraps/)
 
-![](http://www.eatingwell.com/recipe/251434/peanut-chicken-cabbage-wraps/)
-
 [Hawaiian Turkey Sliders](http://www.eatingwell.com/recipe/254610/hawaiian-turkey-sliders/)
+
+[Curried Shrimp Lettuce Wraps](http://www.eatingwell.com/recipe/251362/curried-shrimp-lettuce-wraps/)
+
+![](https://imagesvc.meredithcorp.io/v3/mm/image?url=https%3A%2F%2Fimages.media-allrecipes.com%2Fuserphotos%2F3759294.jpg&w=550&h=550&c=sc&poi=face&q=85)
+
+[Beef Taquitos](http://www.eatingwell.com/recipe/252526/oven-fried-beef-taquitos-for-two/)
+
+[Beef Chimichangas](http://www.eatingwell.com/recipe/251391/beef-chimichangas/)
