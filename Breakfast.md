@@ -43,4 +43,14 @@
 
 [Monkey Bread](https://www.skinnykitchen.com/recipes/monkey-bread/)
 
+[Ultimate Fruity Granola](https://www.tasteofhome.com/recipes/ultimate-fruity-granola/)
 
+[Rice Crust Spinach Quiche](https://www.tasteofhome.com/recipes/rice-crust-spinach-quiche/)
+
+[Dark Chocolate Granola](https://www.allrecipes.com/recipe/213795/dees-dark-chocolate-granola/?internalSource=hub%20recipe&referringId=1807&referringContentType=Recipe%20Hub&clickId=cardslot%2016)
+
+       I would recommend omitting the margarine spread from the above recipe.
+
+[]()
+
+[]()
