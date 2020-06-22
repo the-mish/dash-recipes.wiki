@@ -14,7 +14,7 @@
 
 ### *The DASH diet: Groceries*
 
-[Sample Non-DASH Grocery List Helper](https://github.com/mishka-goodgirl/dash-recipes/wiki/samples)
+[Sample Non-DASH Grocery List Helper](ttps://github.com/the-mish/dash-recipes/wiki/Sample-Menu-Planners-and-Grocery-Lists)
 
 [DASH Grocery List Helper](https://github.com/mishka-goodgirl/dash-recipes/wiki/DASH-Grocery-List-Helper)
 
