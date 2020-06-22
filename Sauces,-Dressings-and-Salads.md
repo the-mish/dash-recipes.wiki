@@ -18,3 +18,18 @@
 [Vinaigrette Salad Dressing](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=13&rId=199)
 
 [Avocado Shrimp Salad](http://www.eatingwell.com/recipe/252997/avocado-shrimp-chopped-salad/)
+
+[Japanese Cucumber Salad](http://www.eatingwell.com/recipe/252108/japanese-cucumber-salad/)
+
+![](https://imagesvc.meredithcorp.io/v3/mm/image?url=https%3A%2F%2Fimages.media-allrecipes.com%2Fuserphotos%2F3755880.jpg&w=1200&h=1200&c=sc&poi=face&q=85)
+
+[]()
+
+
+[]()
+
+
+[]()
+
+
+[]()
