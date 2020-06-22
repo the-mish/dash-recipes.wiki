@@ -5,6 +5,10 @@
 
 [Oatmeal Pecan Waffles](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=9&rId=152)
 
+[Power Sandwich](https://www.skinnykitchen.com/recipes/panera-egg-white-avocado-and-spinach-power-breakfast-sandwich-copycat/)
+
+![](https://www.skinnykitchen.com/wp-content/uploads/2014/11/Panera-Breakfast-Sandwich-photo-e1415820924382.jpg)
+
 [Veggie Quiche Minis](https://thedashdiet.net/veggie-quiche-muffins/)
 
 [Spinach, Mushroom, & Parm Scramble](https://thedashdiet.net/spinach-mushroom-and-feta-cheese-scramble/) 
@@ -17,10 +21,6 @@
 
 [Flax Banana Yogurt Muffins](https://thedashdiet.net/flax-banana-yogurt-muffins/)
 
-[Egg and Tomato Bk Melt](https://thedashdiet.net/eggs-and-tomato-breakfast-melts/)
-
-[Avocado "Toast"](https://thedashdiet.net/crunchy-avocado-toast/)
-
 [Banana Nut Pancakes](https://thedashdiet.net/banana-nut-pancakes/)
 
 [3 Grain Raspberry Muffins](https://thedashdiet.net/three-grain-raspberry-muffins/)
@@ -29,7 +29,13 @@
 
 ![](https://thedashdiet.net/wp-content/uploads/2016/05/whole-wheat-pumpkin-pancakes-500x300.jpg)
 
+[Egg and Tomato Bk Melt](https://thedashdiet.net/eggs-and-tomato-breakfast-melts/)
 
+[Avocado "Toast"](https://thedashdiet.net/crunchy-avocado-toast/)
+
+[Mock Egg McMuffin](https://www.skinnykitchen.com/recipes/egg-mcmuffin-made-skinny-yum/)
+
+![](https://www.skinnykitchen.com/wp-content/uploads/2013/12/egg-mc-muffinJPG.jpg)
 
 
 
