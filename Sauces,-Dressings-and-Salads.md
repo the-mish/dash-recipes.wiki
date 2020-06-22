@@ -16,3 +16,5 @@
 [Orange Ginger Dressing](https://skinnyms.com/orange-ginger-sesame-salad-dressing/)
 
 [Vinaigrette Salad Dressing](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=13&rId=199)
+
+[Avocado Shrimp Salad](http://www.eatingwell.com/recipe/252997/avocado-shrimp-chopped-salad/)
