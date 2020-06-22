@@ -25,8 +25,6 @@
 
 ![](https://skinnyms.com/wp-content/uploads/2018/07/BakedChickenAndVegetableSpringRolls-5.jpg)
 
-[Greek Goddess Salad](http://www.eatingwell.com/recipe/258450/green-goddess-salad-with-chickpeas/)
-
 [Chicken Quinoa Burrito Bowl](http://www.eatingwell.com/recipe/254609/chipotle-chicken-quinoa-burrito-bowl/)
 
 [Fried Chicken Sliders](https://skinnyms.com/cheesecake-factorys-southern-fried-chicken-sliders-copycat-recipe/)
