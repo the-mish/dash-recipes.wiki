@@ -14,6 +14,12 @@
 
 ### *The DASH diet: Groceries*
 
+[Sample Non-DASH Grocery List Helper]()
+
+[DASH Grocery List Helper]()
+
+**list the specific menu items you will make with said groceries**
+
 ### *My Thoughts on Different Recipes: The DASH Journey*
 
 [Week 1]()
