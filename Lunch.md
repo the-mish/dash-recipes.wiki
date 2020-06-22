@@ -3,6 +3,8 @@
 
 [Hawaiian Huli Huli Chicken](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=126)
 
+[Osaka Okonomiyaki](https://skinnyms.com/6-ingredient-orange-chicken-recipe/)
+
 [Pupusas Revueltas or Salvadoran-Style Stuffed Masa Cakes](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=10&rId=176)
 
 [Baked Eggrolls](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=125)
