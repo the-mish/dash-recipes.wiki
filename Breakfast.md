@@ -7,6 +7,8 @@
 
 [Fruitburst Muffins](https://www.bbcgoodfood.com/recipes/fruitburst-muffins)
 
+[WW Crepes](http://www.eatingwell.com/recipe/252901/whole-wheat-crepes/)
+
 [Power Sandwich](https://www.skinnykitchen.com/recipes/panera-egg-white-avocado-and-spinach-power-breakfast-sandwich-copycat/)
 
 ![](https://www.skinnykitchen.com/wp-content/uploads/2014/11/Panera-Breakfast-Sandwich-photo-e1415820924382.jpg)
@@ -28,6 +30,10 @@
 [Banana Nut Pancakes](https://thedashdiet.net/banana-nut-pancakes/)
 
 [3 Grain Raspberry Muffins](https://thedashdiet.net/three-grain-raspberry-muffins/)
+
+[Carrot Cake Muffins](http://www.eatingwell.com/recipe/278017/healthy-carrot-cake-muffins/)
+
+[Banana Nut Oatmeal Cups](http://www.eatingwell.com/recipe/274166/baked-banana-nut-oatmeal-cups/)
 
 [WW Pumpkin Pancakes](https://thedashdiet.net/whole-wheat-pumpkin-pancakes/)
 
