@@ -22,8 +22,8 @@
 
 ### *My Thoughts on Different Recipes: The DASH Journey*
 
-[Week 1]()
+[Week 1]() *not yet started*
 
-[Week 2]()
+[Week 2]() *not yet started*
 
-[Week 3]()
+[Week 3]() *not yet started*
