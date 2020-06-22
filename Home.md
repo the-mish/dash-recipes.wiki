@@ -2,7 +2,7 @@
 
 ![](https://skinnyms.com/wp-content/uploads/2015/12/Black-Bean-and-Quinoa-Chili-Bowl.jpg)
 
-*this is the Black Bean and Quinoa Chili Bowl, which can be found under the dinner options!*
+*the Black Bean and Quinoa Chili Bowl, which can be found under Dinner*
 
 [Why DASH?](https://github.com/mishka-goodgirl/dash-recipes/wiki/Why-DASH%3F)
 
