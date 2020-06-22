@@ -1,6 +1,8 @@
 ### Who says reduced salt means less flavor??
 *the following recipes were found on third party websites and are not my own*
 
+[Southwestern Pasta Salad](https://www.yummly.com/recipe/Southwestern-Pasta-Salad-with-Yogurt-Salsa-Dressing-2592198?prm-v1)
+
 [Pico de gallo](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=13&rId=190)
 
 [Super Quick Chunky Tomato Sauce](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=13&rId=146)
