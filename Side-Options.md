@@ -29,6 +29,9 @@
 
 [Instant Pot Mac and Cheese](https://skinnyms.com/instant-pot-mac-and-cheese/)
 
+[Pineapple Rice](https://www.skinnykitchen.com/recipes/simple-to-make-and-very-healthy-pineapple-brown-rice/)
+
+![](https://www.skinnykitchen.com/wp-content/uploads/2013/03/asian-rice.jpg)
 
 
 
