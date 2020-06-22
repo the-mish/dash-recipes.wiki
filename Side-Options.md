@@ -9,6 +9,8 @@
 
 [Tasty Tasty Greens](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=7&rId=231)
 
+[Parsnip Fries](http://www.eatingwell.com/recipe/256495/parsnip-fries/)
+
 [Baked Beans](https://www.skinnykitchen.com/recipes/skinny-classic-baked-beans/)
 
 [Cornbread Stuffing](https://skinnyms.com/slow-cooker-cornbread-stuffing/)
