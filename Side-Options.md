@@ -7,6 +7,8 @@
 
 [Tasty Tasty Greens](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=7&rId=231)
 
+[Baked Beans](https://www.skinnykitchen.com/recipes/skinny-classic-baked-beans/)
+
 [Cornbread Stuffing](https://skinnyms.com/slow-cooker-cornbread-stuffing/)
 
 ![](https://skinnyms.com/wp-content/uploads/2018/11/Slow-Cooker-Cornbread-Stuffing.jpg)
