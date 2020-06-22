@@ -5,6 +5,8 @@
 
 [Spinach and Cheese Wontons](https://www.skinnykitchen.com/recipes/low-calorie-spinach-and-cheese-wontons-air-fryer-or-baked/)
 
+[Curried Baked Beans](http://www.eatingwell.com/recipe/258512/curried-baked-beans/)
+
 [Tasty Tasty Greens](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=7&rId=231)
 
 [Baked Beans](https://www.skinnykitchen.com/recipes/skinny-classic-baked-beans/)
