@@ -12,7 +12,7 @@
 
 [Side Options](https://github.com/mishka-goodgirl/dash-recipes/wiki/Side-Options)
 
-### *Meals that I have Made and Tried so Far:*
+### *My Thoughts on Different Recipes*
 
 [Week 1]()
 [Week 2]()
