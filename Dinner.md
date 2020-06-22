@@ -5,6 +5,8 @@
 
 [Chicken Primavera](https://eat-drink-love.com/low-fat-pasta-primavera/)
 
+[Caribbean-inspired Chicken Kabobs](https://www.allrecipes.com/recipe/238688/caribbean-inspired-grilled-chicken-kabobs/?internalSource=staff%20pick&referringId=14991&referringContentType=Recipe%20Hub&clickId=cardslot%206)
+
 [Grilled Pork Tenderloin with Asian Sauce](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=4&rId=28)
 
 ![](https://healthyeating.nhlbi.nih.gov/images/food/asian_pork.jpg)
