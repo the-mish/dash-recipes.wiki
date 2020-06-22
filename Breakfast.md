@@ -45,8 +45,6 @@
 
 [Mock Egg McMuffin](https://www.skinnykitchen.com/recipes/egg-mcmuffin-made-skinny-yum/)
 
-![](https://www.skinnykitchen.com/wp-content/uploads/2013/12/egg-mc-muffinJPG.jpg)
-
 [Monkey Bread](https://www.skinnykitchen.com/recipes/monkey-bread/)
 
 [Ultimate Fruity Granola](https://www.tasteofhome.com/recipes/ultimate-fruity-granola/)
@@ -57,6 +55,4 @@
 
        I would recommend omitting the margarine spread from the above recipe.
 
-[]()
 
-[]()
