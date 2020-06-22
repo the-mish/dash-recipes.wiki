@@ -18,7 +18,6 @@
 
 [DASH Grocery List Helper](https://github.com/the-mish/dash-recipes/wiki/DASH-Grocery-List-Helper)
 
-**list the specific menu items you will make with said groceries**
 
 ### *My Thoughts on Different Recipes: The DASH Journey*
 
