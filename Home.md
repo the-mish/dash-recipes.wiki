@@ -2,11 +2,13 @@
 
 ![](https://skinnyms.com/wp-content/uploads/2015/12/Black-Bean-and-Quinoa-Chili-Bowl.jpg)
 
-*the Black Bean and Quinoa Chili Bowl, which can be found under Dinner*
+*the Black Bean and Quinoa Chili Bowl, which can be found in 
+[Dinner](https://github.com/mishka-goodgirl/dash-recipes/wiki/Dinner)*
+
 
 [Why DASH?](https://github.com/mishka-goodgirl/dash-recipes/wiki/Why-DASH%3F)
 
-[What is Hypertension?](https://github.com/mishka-goodgirl/dash-recipes/wiki/What-Is-Hypertension%3F)
+[What is Hypertension (HTN)?](https://github.com/mishka-goodgirl/dash-recipes/wiki/What-Is-Hypertension%3F)
 
 [Causes and Risks of HTN](https://github.com/mishka-goodgirl/dash-recipes/wiki/Causes-And-Risks-of-HTN)
 
