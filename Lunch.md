@@ -21,6 +21,10 @@
 
 [Fried Chicken Sliders](https://skinnyms.com/cheesecake-factorys-southern-fried-chicken-sliders-copycat-recipe/)
 
+[Bean Burgers](http://www.eatingwell.com/recipe/256455/salsa-black-bean-burgers/)
+
+[]()
+
 [Baked Chicken and Veggie Spring Rolls](https://skinnyms.com/baked-chicken-and-vegetable-spring-rolls/)
 
 ![](https://skinnyms.com/wp-content/uploads/2018/07/BakedChickenAndVegetableSpringRolls-5.jpg)
