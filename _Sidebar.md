@@ -12,7 +12,9 @@
 
 [Side Options](https://github.com/mishka-goodgirl/dash-recipes/wiki/Side-Options)
 
-### *My Thoughts on Different Recipes: The Journey*
+### *The DASH diet: Groceries*
+
+### *My Thoughts on Different Recipes: The DASH Journey*
 
 [Week 1]()
 
