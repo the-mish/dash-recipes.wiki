@@ -37,3 +37,4 @@
 
 ![](http://www.eatingwell.com/recipe/251434/peanut-chicken-cabbage-wraps/)
 
+[Hawaiian Turkey Sliders](http://www.eatingwell.com/recipe/254610/hawaiian-turkey-sliders/)
