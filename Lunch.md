@@ -23,7 +23,7 @@
 
 [Bean Burgers](http://www.eatingwell.com/recipe/256455/salsa-black-bean-burgers/)
 
-[]()
+[Sweet Potato & Black Bean Chili](http://www.eatingwell.com/recipe/250222/sweet-potato-black-bean-chili/)
 
 [Baked Chicken and Veggie Spring Rolls](https://skinnyms.com/baked-chicken-and-vegetable-spring-rolls/)
 
