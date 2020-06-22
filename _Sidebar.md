@@ -16,7 +16,7 @@
 
 [Sample Menu Planners and Grocery Lists](https://github.com/the-mish/dash-recipes/wiki/Sample-Menu-Planners-and-Grocery-Lists)
 
-[DASH Grocery List Helper](https://github.com/mishka-goodgirl/dash-recipes/wiki/DASH-Grocery-List-Helper)
+[DASH Grocery List Helper](https://github.com/the-mish/dash-recipes/wiki/DASH-Grocery-List-Helper)
 
 **list the specific menu items you will make with said groceries**
 
