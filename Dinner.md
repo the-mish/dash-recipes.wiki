@@ -11,6 +11,8 @@
 
 [Fish Tacos](https://skinnyms.com/these-summer-fish-tacos-are-absolutely-scrumptious/)
 
+[Bean Enchilada Casserole](https://www.skinnykitchen.com/recipes/absolutely-delicious-skinny-beef-and-bean-enchilada-casserole/)
+
 [Japanese Style Beef and Noodle Soup](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=15&rId=8)
 
 [Yosemite Chicken Stew n' Dumplings](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=15&rId=255)
