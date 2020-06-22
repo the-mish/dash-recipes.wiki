@@ -1,4 +1,4 @@
-# Welcome to my WORLD of DASH Recipes!
+# Welcome to my DASH Recipe Repository!
 
 ![](https://skinnyms.com/wp-content/uploads/2015/12/Black-Bean-and-Quinoa-Chili-Bowl.jpg)
 
