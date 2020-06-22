@@ -21,7 +21,7 @@
 
 ### *My Thoughts on Different Recipes: The DASH Journey*
 
-[Week 1]() *not yet started*
+[Week 1](https://github.com/the-mish/dash-recipes/wiki/Week-1-Experience) 
 
 [Week 2]() *not yet started*
 
