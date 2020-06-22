@@ -20,3 +20,5 @@ https://healthyeating.nhlbi.nih.gov/default.aspx
 https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure
 
 https://www.heart.org/-/media/data-import/downloadables/0/e/6/pe-abh-how-do-i-follow-a-healthy-diet-ucm_300467.pdf
+
+![](https://www.hopkinsmedicine.org/sebin/j/p/doctor_speaking_to_patient.jpg)
