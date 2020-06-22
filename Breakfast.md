@@ -5,6 +5,8 @@
 
 [Oatmeal Pecan Waffles](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=9&rId=152)
 
+[Fruitburst Muffins](https://www.bbcgoodfood.com/recipes/fruitburst-muffins)
+
 [Power Sandwich](https://www.skinnykitchen.com/recipes/panera-egg-white-avocado-and-spinach-power-breakfast-sandwich-copycat/)
 
 ![](https://www.skinnykitchen.com/wp-content/uploads/2014/11/Panera-Breakfast-Sandwich-photo-e1415820924382.jpg)
@@ -14,6 +16,8 @@
 [Spinach, Mushroom, & Parm Scramble](https://thedashdiet.net/spinach-mushroom-and-feta-cheese-scramble/) 
 
 [Turkey Sausage and Mushroom Strata](https://thedashdiet.net/turkey-sausage-and-mushroom-strata/)
+
+[Fruit Nut Granola](https://www.bbcgoodfood.com/recipes/fruit-nut-granola-0)
 
 [Fruit Pizza](https://thedashdiet.net/fruit-pizza/)
 
