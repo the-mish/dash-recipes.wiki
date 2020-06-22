@@ -12,8 +12,10 @@
 
 [Side Options](https://github.com/mishka-goodgirl/dash-recipes/wiki/Side-Options)
 
-### *My Thoughts on Different Recipes*
+### *My Thoughts on Different Recipes: The Journey*
 
 [Week 1]()
+
 [Week 2]()
+
 [Week 3]()
