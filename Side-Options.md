@@ -3,6 +3,8 @@
 
 [Oven-Baked French Fries](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=7&rId=275)
 
+[Spinach and Cheese Wontons](https://www.skinnykitchen.com/recipes/low-calorie-spinach-and-cheese-wontons-air-fryer-or-baked/)
+
 [Tasty Tasty Greens](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=7&rId=231)
 
 [Cornbread Stuffing](https://skinnyms.com/slow-cooker-cornbread-stuffing/)
