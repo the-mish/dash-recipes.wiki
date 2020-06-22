@@ -33,4 +33,7 @@
 
 [Bean Burgers](http://www.eatingwell.com/recipe/256455/salsa-black-bean-burgers/)
 
-[Peanut Chicken Wraps]()
+[Peanut Chicken Cabbage Wraps](http://www.eatingwell.com/recipe/251434/peanut-chicken-cabbage-wraps/)
+
+![](http://www.eatingwell.com/recipe/251434/peanut-chicken-cabbage-wraps/)
+
