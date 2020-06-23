@@ -8,7 +8,7 @@ One of my first realizations was how "sweet" our sweet tea tasted, and I have al
 
 Breakfast--> We had leftovers from yesterday's brunch, which was a **breakfast burrito.** We made it healthier by using whole wheat tortillas and topping it with freshly sliced tomatoes and avocados. 
 
-Lunch--> **Canned Hot Soup **with added frozen peas, with a side of whole wheat french bread.
+Lunch--> **Canned Hot Soup** with added frozen peas, with a side of whole wheat french bread.
 
 Dinner--> **Carribean-style Chicken Kabobs and White Rice**: it was delicious! My favorite part was the grilled pineapple because of its savory flavor because it soaked in the umami from the marinade. I think that I cut the chicken into too large of chunks, causing some to be overcooked and dry. However, this meal was quite clean over plain white rice that complemented the savory kabobs. The largest downside may be the preparation time, as the marination process took at least 4 to 5 hours, with the grilling process taking approximately 30 to 40 minutes.
 
@@ -18,5 +18,5 @@ Breakfast--> We had **avocado and tomatoes over toast**. It was very easy! I thi
 
 Lunch--> **Ham, Lettuce, Cheese, Tomato, Onion sandwich.** John's favorite go-to lunch topped with a little mayo and mustard. (Possibly Ghost Pepper Mustard) 
 
-Dinner--> **Black Bean and Quinoa Chili Bowl **
+Dinner--> **Black Bean and Quinoa Chili Bowl**
 
