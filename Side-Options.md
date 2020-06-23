@@ -3,6 +3,8 @@
 
 [Oven-Baked French Fries](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=7&rId=275)
 
+[Cilantro Lime Rice](https://skinnyms.com/cilantro-lime-basmati-rice-chiptole-copycat-recipe/)
+
 [Spinach and Cheese Wontons](https://www.skinnykitchen.com/recipes/low-calorie-spinach-and-cheese-wontons-air-fryer-or-baked/)
 
 [Curried Baked Beans](http://www.eatingwell.com/recipe/258512/curried-baked-beans/)
