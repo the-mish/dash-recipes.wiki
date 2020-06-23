@@ -23,6 +23,6 @@
 
 [Week 1](https://github.com/the-mish/dash-recipes/wiki/Week-1-Experience) 
 
-[Week 2](https://github.com/the-mish/dash-recipes/wiki/Week-2-Experience) 
+[Week 2](https://github.com/the-mish/dash-recipes/wiki/Week-2-Experience) *not yet started*
 
-[Week 3]() *not yet started*
+[Week 3](https://github.com/the-mish/dash-recipes/wiki/Week-3-Experience) *not yet started*
