@@ -5,6 +5,8 @@
 
 [Oven Baked Tonkatsu](https://www.justonecookbook.com/baked-tonkatsu/)
 
+[Kale and Sausage Soup Recipe](https://skinnyms.com/slow-cooker-kale-and-sausage-soup-recipe/)
+
 [Chicken Primavera](https://eat-drink-love.com/low-fat-pasta-primavera/)
 
 [Caribbean-inspired Chicken Kabobs](https://www.allrecipes.com/recipe/238688/caribbean-inspired-grilled-chicken-kabobs/?internalSource=staff%20pick&referringId=14991&referringContentType=Recipe%20Hub&clickId=cardslot%206)
