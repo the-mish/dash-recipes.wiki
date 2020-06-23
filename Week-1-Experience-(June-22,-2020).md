@@ -4,3 +4,7 @@ One of my first realizations was how "sweet" our sweet tea tasted, and I have al
 
 Monday, June 22nd, 2020 
 
+Breakfast--> We had leftovers from the day prior, which was a breakfast burrito. It wasn't the *most* healthy version given that we had 100% sausage in it, but we made it healthier with whole wheat tortillas and freshly sliced tomatoes and avocados. 
+
+Lunch-->
+
