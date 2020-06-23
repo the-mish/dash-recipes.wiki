@@ -1,1 +1,0 @@
-I am beginning my first week into integrating the DASH diet into my daily life.

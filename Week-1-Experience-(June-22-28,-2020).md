@@ -1,0 +1,6 @@
+This is our first week, and we began on June 22nd, 2020. I am realizing that the DASH diet isn't that different from our previous way of eating. But there are still differences!
+
+One of my first realizations was how "sweet" our sweet tea tasted, and I have already adjusted my recipe from using 1.5 cups of sugar to just 1 cup. It seems as though our taste buds are adjusting to the reduction in sugar and salt. But this is not something I researched, so please do not quote me on this!
+
+Monday, June 22nd, 2020 
+
