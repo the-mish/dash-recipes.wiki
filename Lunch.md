@@ -19,6 +19,8 @@
 
 [Chicken Salad](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=287)
 
+[Quinoa or Rice Black Bean Burrito Bowls](https://toriavey.com/toris-kitchen/quinoa-black-bean-burrito-bowls/)
+
 [Mexican Lasagna](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=129)
 
 [Sweet Potato & Black Bean Chili](http://www.eatingwell.com/recipe/250222/sweet-potato-black-bean-chili/)
