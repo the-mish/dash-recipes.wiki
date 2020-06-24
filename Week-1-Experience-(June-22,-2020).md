@@ -18,5 +18,13 @@ Breakfast--> We had **avocado and tomatoes over toast**. It was very easy! I thi
 
 Lunch--> **Ham, Lettuce, Cheese, Tomato, Onion sandwich.** John's favorite go-to lunch topped with a little mayo and mustard. (Possibly Ghost Pepper Mustard) 
 
-Dinner--> **Black Bean and Quinoa Chili Bowl**
+Dinner--> **Black Bean and Quinoa Chili Bowl** was delicious! I topped this dish with some sour cream and freshly minced parsley and cilantro for a refreshing taste! This made a perfect dinner, but I think it will make a good lunch as well especially with all of the leftovers!
+
+## Wednesday, June 24th, 2020
+
+Breakfast --> Leftover dinner :+1: 
+
+Lunch -->
+
+Dinner -->
 
