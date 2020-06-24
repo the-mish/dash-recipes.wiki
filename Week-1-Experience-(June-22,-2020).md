@@ -24,7 +24,7 @@ Dinner--> **Black Bean and Quinoa Chili Bowl** was delicious! I topped this dish
 
 Breakfast --> Leftover dinner :+1: 
 
-Lunch -->
+Lunch --> Greek Goddess Salad with Chickpeas: Not really my favorite. The dressing was not as flavorful as the "greek goddess" name envoked, but I did enjoy the nutty flavor that the chickpeas gave the salad. I added leftover corn from yesterday into the salad for added crunch and sweetness. It made a refreshing lunch with a side of garlic bread. 
 
 Dinner -->
 
