@@ -6,10 +6,10 @@
 
 [What is Hypertension (HTN)?](https://github.com/mishka-goodgirl/dash-recipes/wiki/What-Is-Hypertension%3F)
 
-![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fsteemitimages.com%2FDQmXRJynKxf3pTwsUuzgHYzfesgGwGSPWMsEPZ9VB6LJt4g%2Fhypertension-the-silent-killer-1.jpg&f=1&nofb=1)
-
 [Causes and Risks of HTN](https://github.com/mishka-goodgirl/dash-recipes/wiki/Causes-And-Risks-of-HTN)
 
 [The DASH Eating Plan](https://github.com/mishka-goodgirl/dash-recipes/wiki/DASH-eating-plan)
 
 [Supporting Resources](https://github.com/mishka-goodgirl/dash-recipes/wiki/Supporting-Resources)
+
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fak1.picdn.net%2Fshutterstock%2Fvideos%2F27247351%2Fthumb%2F12.jpg&f=1&nofb=1)
