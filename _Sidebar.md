@@ -12,7 +12,7 @@
 
 [Side Options](https://github.com/mishka-goodgirl/dash-recipes/wiki/Side-Options)
 
-![](https://external-mia3-2.xx.fbcdn.net/safe_image.php?d=AQDC2yfcY0kFwlzV&url=https%3A%2F%2Fonbeachhome.com%2Fwp-content%2Fuploads%2F2020%2F06%2FLast-One-1.gif&_nc_hash=AQCjZDRmM4NSN0x3)
+![](https://onbeachhome.com/wp-content/uploads/2020/06/Last-One-1.gif)
 
 ### *The DASH diet: Groceries*
 
