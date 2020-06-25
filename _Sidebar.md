@@ -12,7 +12,7 @@
 
 [Side Options](https://github.com/mishka-goodgirl/dash-recipes/wiki/Side-Options)
 
-![](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fmurphysamandjodi.com%2Fwp-content%2Fuploads%2F2017%2F03%2Fgiphy-6.gif&f=1&nofb=1)
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.blueapron.com%2Frecipes%2F33%2Fsquare_newsletter_images%2F20141219-2009-590-7961%2F33_hi_res.jpg&f=1&nofb=1)
 
 ### *The DASH diet: Groceries*
 
