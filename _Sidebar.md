@@ -28,3 +28,5 @@
 [Week 2](https://github.com/the-mish/dash-recipes/wiki/Week-2-Experience) *not yet started*
 
 [Week 3](https://github.com/the-mish/dash-recipes/wiki/Week-3-Experience) *not yet started*
+
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.giphy.com%2Fmedia%2F13mLwGra9bNEKQ%2Fgiphy.gif&f=1&nofb=1)
