@@ -28,3 +28,19 @@ Lunch --> **Greek Goddess Salad with Chickpeas**: Not really my favorite. The dr
 
 Dinner --> We still had leftovers from the **Black Bean and Quinoa Chili Bowl**! Can you believe it? I called it "Mexican Jambalya" and wrapped it into whole wheat tortillas sprinkled with extra sharp cheddar. We ate it like burritos
 
+## Thursday, June 25th, 2020
+
+Breakfast --> Mock McMuffins
+
+Lunch --> Udon with stir-fried mushrooms and chicken and scallions on top
+
+Dinner --> **Yosemite Chicken and Dumpling Stew** I was not very satisfied with this dish. The dumplings were a little too large, and the stew was not very tasty. I think that it was not worth making compared to how long it took to make this stew, in my opinion.
+
+## Friday, June 26th, 2020
+
+Breakfast --> Leftover Dinner :+1: 
+
+Lunch --> Quesadillas and a side of fruit
+
+Dinner --> **Beef and Bean Enchilada Casserole** This was a winner! We both loved this dish so much. It was so delicious with some salsa and topped with greek yogurt (we were out of sour cream). We also topped it with cilantro. 
+
