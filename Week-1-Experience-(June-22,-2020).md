@@ -42,5 +42,5 @@ Breakfast --> Leftover Dinner :+1:
 
 Lunch --> Quesadillas and a side of fruit
 
-Dinner --> **Beef and Bean Enchilada Casserole** This was a winner! We both loved this dish so much. It was so delicious with some salsa and topped with greek yogurt (we were out of sour cream). We also topped it with cilantro. 
+Dinner --> **Beef and Bean Enchilada Casserole** This was a winner! We both loved this dish so much. It was so delicious with some salsa and topped with greek yogurt (we were out of sour cream). We also topped it with cilantro. See the following link for the recipe: https://www.skinnykitchen.com/recipes/absolutely-delicious-skinny-beef-and-bean-enchilada-casserole/
 
