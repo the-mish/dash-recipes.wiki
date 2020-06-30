@@ -9,6 +9,8 @@
 
 [Baked Eggrolls](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=125)
 
+[Chinese Egg Rolls] (https://www.food.com/recipe/chinese-egg-rolls-134053)
+
 [Chicken Mushroom Fricasse](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=2&rId=16)
 
 [Pasta Caprese](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=5&rId=46)
