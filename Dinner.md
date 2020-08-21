@@ -53,6 +53,10 @@
 
 [Teriyaki Salmon and Veggies](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=3&rId=23)
 
+[Low Carb Lasagna](https://www.wellplated.com/low-carb-lasagna/)
+
+[29 Healthy Slow Cooker Recipes](https://www.brit.co/healthy-easy-slow-cooker-recipes/)
+
 [Cornish Pasties](https://www.justapinch.com/recipes/main-course/main-course-other-main-course/cornish-pasties.html)
 
 ![](https://lh3.googleusercontent.com/c7dRb02yItsaJKs5HzfrTPRQJpzMmJdUw-bfIvBtIbKXJVzEsa91GX7bo5pZeJZuV76ybbSxtN-yqLh61Lh4S33G5sNdC7Aqojd40wA=w600-rw-l68-e365)
