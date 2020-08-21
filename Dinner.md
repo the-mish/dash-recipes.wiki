@@ -53,4 +53,6 @@
 
 [Teriyaki Salmon and Veggies](https://healthyeating.nhlbi.nih.gov/recipedetail.aspx?linkId=1&cId=3&rId=23)
 
+[Cornish Pasties](https://www.justapinch.com/recipes/main-course/main-course-other-main-course/cornish-pasties.html)
+
 
